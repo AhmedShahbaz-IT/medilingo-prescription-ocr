@@ -1,0 +1,35 @@
+# ---- MediScript AI requirements ----
+# Pinned to match the original notebook's working setup.
+# Install with:  pip install -r requirements.txt --upgrade
+
+# Core numerical / DL stack
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+pillow>=10.0.0
+pandas>=2.0.0
+pyyaml>=6.0
+
+# YOLOv8 detector
+ultralytics==8.3.0
+
+# VLM (Qwen2.5-VL) + transformers
+transformers>=4.45.0
+accelerate>=0.30.0
+sentencepiece>=0.2.0
+qwen-vl-utils>=0.0.8
+einops>=0.8.0
+
+# Tesseract OCR (Python bindings — needs system tesseract too; see README)
+pytesseract>=0.3.10
+
+# Evaluation utilities (kept for parity with notebook)
+jiwer>=3.0.0
+rapidfuzz>=3.0.0
+
+# PyTorch — install the right wheel for your platform.
+# For CUDA, prefer the official command from https://pytorch.org/get-started/locally/
+# For CPU-only, the line below will work on most systems:
+torch>=2.1.0
+
+# Streamlit frontend
+streamlit>=1.32.0
